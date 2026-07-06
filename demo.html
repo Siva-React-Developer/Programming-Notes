@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+        body{
+            position: relative;
+        }
+         nav{
+            background-color: black;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+         }
+        .nav > ul{
+            margin: 0;
+            list-style: none;
+        }
+        .nav > ul> li{
+            padding: 15px;
+        }
+        .nav > ul> li > a{
+            color: white;
+            text-decoration: none;
+        }
+        
+        .homepage::before{
+            content: "hii";
+            font-size: 30px;
+        }
+        .wrapper{
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        .spinner{
+            height: 150px;
+            width: 150px;
+            background-color: yellow;
+            border: 1px solid red;
+            /* border-radius: 50%; */
+            border-top-left-radius: 90%;
+            animation: rotaion 3s forwards 2;
+        }
+        @keyframes rotaion {
+            0%{
+                transform: rotate(0deg);
+            }
+            100%{
+                transform: rotate(360deg);
+            }
+        }
+        section{
+            height: auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: aqua;
+            padding: 200px 200px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav nav-left">
+            <ul>
+                <li><a href="">Medvice Solutions</a></li>
+            </ul>
+        </div>
+        <div class="nav nav-right">
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">ContactUs</a></li>
+                <li><a href="">settings</a></li>
+            </ul>
+        </div>
+    </nav>
+    <section>
+        <div class="home">
+            <p class="homepage">Medvice</p>
+        </div>
+    </section>
+    <div class="wrapper">
+        <div class="spinner">
+
+        </div>
+    </div>
+</body>
+</html>
