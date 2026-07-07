@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- headings -->
+    <h1>Main Heading</h1>
+    <h2>Section</h2>
+    <h3>Sub Section</h3>
+    <h4>Main Heading</h4>
+    <h5>Section</h5>
+    <h6>Sub Section</h6>
+
+    <!-- paragrapghs -->
+    <p>paragrapghs</p>
+    <br />
+    <hr />
+    <pre>hii everything is fine right?</pre>
+
+    <!-- formating tags -->
+    <p>
+      <b>Bold</b>
+      <strong>Important</strong>
+      <i>Italic</i>
+      <em>Emphasis</em>
+      <u>Underline</u>
+      <mark>Highlight</mark>
+      <small>Small</small>
+      <del>Deleted</del>
+      <ins>Inserted</ins>
+      H<sub>2</sub>O 2<sup>3</sup>
+      <code>console.log()</code>
+    </p>
+
+    <!-- anchor tags -->
+    <a href="https://google.com" target="_blank" rel="noopener noreferrer"
+      >Website</a
+    >
+    <a href="Html.html" target="_blank" hreflang="es">Relative Path</a>
+    <a href="#contact">Section</a>
+    <a href="mailto:test@gmail.com" target="_parent">Email</a>
+    <a href="tel:+919999999999" target="_top">Phone</a>
+    <a href="javascript:void(0)">No Action</a>
+    <a href="StampedQuote.pdf" download type="application/pdf" title="pdf"
+      >download</a
+    >
+
+    <!-- images -->
+    <img
+      src="NTR.png"
+      loading="lazy"
+      alt="photo"
+      height="100px"
+      width="100px"
+    />
+
+    <!-- video -->
+    <video
+      controls
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="metadata"
+      poster="NTR.png"
+    >
+      <source src="movie.mp4" type="video/mp4" />
+      <source src="movie.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+
+    <!-- lists -->
+    <ol type="a" start="3" reversed>
+      <li>Apple</li>
+      <li value="10">Banana</li>
+    </ol>
+    <ul style="list-style-type: square">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+    </ul>
+    <dl>
+      <dt>HTML</dt>
+      <dd>Markup Language</dd>
+      <dt>CSS</dt>
+      <dd>Styles the webpage</dd>
+    </dl>
+
+    <!-- table -->
+    <table border="5" cellpadding="10">
+      <caption>
+        student details
+      </caption>
+      <thead>
+        <tr>
+          <th>Slno</th>
+          <th>Name</th>
+          <th>Age</th>
+          <th colspan="2">skills</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1.</td>
+          <td>Siva</td>
+          <td>25</td>
+          <td>python</td>
+          <td>java</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="5" style="text-align: center">total</td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <!-- forms -->
+    <form
+      action="login.php"
+      method="post"
+      autocomplete="on"
+      target="_blank"
+      enctype="application/x-www-form-urlencoded"
+      enctype="multipart/form-data"
+      enctype="multipart/form-data"
+      accept-charset="UTF-8"
+    >
+      <label>Name:</label>
+      <input type="text" />
+      <br />
+      <label>Password:</label>
+      <input type="password" />
+      <br />
+      <label>Email:</label>
+      <input type="email" />
+      <br />
+      <label>Age:</label>
+      <input type="number" />
+      <br />
+      <label>Phone:</label>
+      <input type="tel" />
+      <br />
+      <label>Website:</label>
+      <input type="url" />
+      <br />
+      <label>DOB:</label>
+      <input type="date" />
+      <br />
+      <label>time:</label>
+      <input type="time" />
+      <br />
+      <label>range:</label>
+      <input type="range" min="0" max="100" />
+      <br />
+      <input type="checkbox" />
+      <br />
+      <input type="radio" name="gender" />
+      Male
+      <input type="radio" name="gender" />
+      Female
+      <br />
+      <input type="file" multiple accept="image/*" />
+      <br />
+      <input type="image" src="submit.png" width="80" />
+      <br />
+      <input type="submit" value="Register" />
+      <br />
+      <input type="reset" value="Clear" />
+      <br />
+      <input type="button" value="Click Me" />
+      <!-- name value placeholder required readonly disabled checked selected (used
+      with
+      <option>
+        , not <input />) autocomplete autofocus maxlength minlength min max step
+        pattern multiple accept size list spellcheck inputmode form formaction
+        formenctype formmethod formnovalidate formtarget -->
+      </option>
+    </form>
+  </body>
+</html>
