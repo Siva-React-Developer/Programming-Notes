@@ -3,11 +3,111 @@
     padding: 0;
     margin: 0;
 }
-#mainContainer>nav{
+body{
+    background-color:rgb(241, 241, 241);
+}
+nav{
     position: fixed;
     top: 0;
     left: 0;
-    height: 80px;
+    height: 70px;
+    width: 100%;
+    background-color: white;
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 5;
+}
+#logo>img{
+    margin: 0px 0px 0px 20px;
+}
+#navLinks{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid black;
+}
+#navLinks>ul{
+    height: 70px;
+    width: 500px;
+    padding: 0px 20px;
+    border: 1px solid black;
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 30px;
+}
+#navLinks>ul>li>a{
+    text-decoration: none;
+    color: rgb(83, 83, 83);
+    font-size: 17px;
+}
+#getInTouch{
+    height: 70px;
+    width: 120px;
+    font-size: 14px;
+    border: none;
+    color: white;
+    background-color: rgb(52, 52, 151);
+}
+main{
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+}
+#heroSection{
     width: 100%;
     border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 0px;
+}
+#mainPoster{
+    /* width: 1200px; */
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    padding: 100px 150px;
+    gap: 100px;
+    background-color: white;
+}
+#posterImage>img{
+    height: 400px;
+    width: 400px;
+}
+#posterContent{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    gap: 5px;
+    border: 1px solid black;
+}
+#posterContent>img{
+    height: 60px;
+    width: 300px;
+}
+#posterContentHeading{
+    font-size: 2.8rem;
+}
+#PcButtons{
+    width: 100%;
+    padding: 15px 0px;
+    border: 1px solid black;
+}
+.buttons{
+    padding: 12px 40px;
+    font-size: 13px;
+    border-radius: 20px;
+    border: none;
+    background-color: white;
+    box-shadow: 0px 1px 5px rgb(87, 87, 87);
+    cursor: pointer;
 }
