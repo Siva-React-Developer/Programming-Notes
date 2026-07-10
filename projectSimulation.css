@@ -1,113 +1,238 @@
-*{
-    box-sizing: border-box;
-    padding: 0;
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+body {
+  background-color: rgb(221, 221, 221);
+}
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 70px;
+  width: 100%;
+  background-color: white;
+  /* border: 1px solid black; */
+  box-shadow: 0px 1px 5px rgb(87, 87, 87);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 5;
+}
+#logo > img {
+  margin: 0px 0px 0px 20px;
+}
+#navLinks {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* border: 1px solid black; */
+}
+#navLinks > ul {
+  height: 70px;
+  /* width: 500px; */
+  padding: 0px 20px;
+  border: 1px solid black;
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: 50px;
+}
+#navLinks > ul > li > a {
+  text-decoration: none;
+  color: rgb(83, 83, 83);
+  font-size: 17px;
+}
+#getInTouch {
+  height: 70px;
+  width: 120px;
+  font-size: 14px;
+  border: none;
+  color: white;
+  background-color: rgb(52, 52, 151);
+}
+.allButtons {
+  display: none;
+  border: none;
+  background: transparent;
+  font-size: 17px;
+  cursor: pointer;
+}
+/* #menuIcon{
+    
+}
+#cancelIcon{
+   
+} */
+@media screen and (max-width: 323px) {
+  #logo > img {
+    height: 30px;
+    width: 150px;
     margin: 0;
-}
-body{
-    background-color:rgb(241, 241, 241);
-}
-nav{
-    position: fixed;
-    top: 0;
-    left: 0;
-    height: 70px;
+  }
+  nav {
+    height: 65px;
     width: 100%;
-    background-color: white;
-    border: 1px solid black;
+    padding: 0px 15px;
+    /* display: flex;
+  align-items: center;
+  justify-content: space-between; */
+  }
+  #menuIcon {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    z-index: 5;
+  }
+  #navLinks > ul {
+    display: none;
+  }
+  #getInTouch {
+    display: none;
+  }
 }
-#logo>img{
-    margin: 0px 0px 0px 20px;
+
+main {
+  position: absolute;
+  top: 70px;
+  left: 0;
+  width: 100%;
 }
-#navLinks{
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    border: 1px solid black;
+#heroSection {
+  width: 100%;
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* padding: 30px 0px; */
 }
-#navLinks>ul{
-    height: 70px;
-    width: 500px;
-    padding: 0px 20px;
-    border: 1px solid black;
-    list-style-type: none;
-    display: flex;
-    align-items: center;
-    justify-content: end;
-    gap: 30px;
+#mainPoster {
+  /* border: 1px solid black; */
+  width: 100%;
+  box-shadow: 0px 1px 5px rgb(87, 87, 87);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  padding: 127px 0px;
+  gap: 200px;
+  background-color: white;
 }
-#navLinks>ul>li>a{
-    text-decoration: none;
-    color: rgb(83, 83, 83);
-    font-size: 17px;
+#posterImage > img {
+  height: 400px;
+  width: 400px;
 }
-#getInTouch{
-    height: 70px;
-    width: 120px;
-    font-size: 14px;
-    border: none;
-    color: white;
-    background-color: rgb(52, 52, 151);
+#posterContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  gap: 5px;
+  border: 1px solid black;
 }
-main{
-    position: absolute;
-    top: 70px;
-    left: 0;
-    width: 100%;
+#posterContent > img {
+  height: 60px;
+  width: 300px;
 }
-#heroSection{
-    width: 100%;
-    border: 1px solid black;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 30px 0px;
+#posterContentHeading {
+  font-size: 2.8rem;
 }
-#mainPoster{
-    /* width: 1200px; */
-    border: 1px solid black;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: row;
-    padding: 100px 150px;
-    gap: 100px;
-    background-color: white;
+#PcButtons {
+  width: 100%;
+  padding: 15px 0px;
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
 }
-#posterImage>img{
-    height: 400px;
-    width: 400px;
+.buttons {
+  padding: 12px 40px;
+  font-size: 13px;
+  border-radius: 20px;
+  border: none;
+  background-color: white;
+  box-shadow: 0px 1px 5px rgb(87, 87, 87);
+  cursor: pointer;
 }
-#posterContent{
-    display: flex;
-    align-items: center;
+
+@media screen and (max-width: 323px) {
+  main {
+    top: 65px;
+  }
+  #mainPoster {
+    flex-direction: column;
+    padding: 15px 0px;
+    gap: 20px;
+  }
+  #posterImage > img {
+    height: 250px;
+    width: 250px;
+  }
+  #posterContent {
+    gap: 5px;
+    padding: 10px 15px;
+  }
+  #posterContent > img {
+    height: 30px;
+    width: 150px;
+  }
+  #posterContentHeading {
+    font-size: 2rem;
+  }
+  #PcButtons {
+    padding: 10px 0px;
+  }
+  .buttons {
+    padding: 10px 25px;
+    font-size: 12px;
+  }
+}
+
+#brandsContainer {
+  width: 100%;
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  background-color: white;
+}
+#bannerHeading {
+  font-size: 18px;
+  padding: 20px 30px;
+  border-right: 2px solid black;
+}
+#brandsImages {
+  height: 90px;
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 70px;
+}
+#brandsImages > img {
+  height: 40px;
+  width: 40px;
+}
+#brandsImages > .abstract {
+  height: 40px;
+  width: 50px;
+}
+@media screen and (max-width: 323px) {
+  #brandsContainer {
     justify-content: center;
     flex-direction: column;
-    text-align: center;
-    gap: 5px;
-    border: 1px solid black;
-}
-#posterContent>img{
-    height: 60px;
-    width: 300px;
-}
-#posterContentHeading{
-    font-size: 2.8rem;
-}
-#PcButtons{
+  }
+  #bannerHeading {
+    font-size: 16px;
+    padding: 20px 17PX;
+    border-bottom: 2px solid black;
+    border-right: none;
+  }
+  #brandsImages {
+    height: auto;
     width: 100%;
-    padding: 15px 0px;
-    border: 1px solid black;
-}
-.buttons{
-    padding: 12px 40px;
-    font-size: 13px;
-    border-radius: 20px;
-    border: none;
-    background-color: white;
-    box-shadow: 0px 1px 5px rgb(87, 87, 87);
-    cursor: pointer;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 25px 20px;
+  }
 }
