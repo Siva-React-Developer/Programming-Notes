@@ -66,30 +66,6 @@ nav {
 #cancelIcon{
    
 } */
-@media screen and (max-width: 323px) {
-  #logo > img {
-    height: 30px;
-    width: 150px;
-    margin: 0;
-  }
-  nav {
-    height: 65px;
-    width: 100%;
-    padding: 0px 15px;
-    /* display: flex;
-  align-items: center;
-  justify-content: space-between; */
-  }
-  #menuIcon {
-    display: flex;
-  }
-  #navLinks > ul {
-    display: none;
-  }
-  #getInTouch {
-    display: none;
-  }
-}
 
 main {
   position: absolute;
@@ -155,7 +131,151 @@ main {
   cursor: pointer;
 }
 
+#brandsContainer {
+  width: 100%;
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  background-color: white;
+}
+#bannerHeading {
+  font-size: 18px;
+  padding: 20px 30px;
+  border-right: 2px solid black;
+}
+#brandsImages {
+  height: 90px;
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 70px;
+}
+#brandsImages > img {
+  height: 40px;
+  width: 40px;
+}
+#brandsImages > .abstract {
+  height: 40px;
+  width: 50px;
+}
+
+#bubbleBannerContainer {
+  width: 100%;
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  background-color: white;
+  padding: 70px 0px;
+  gap: 350px;
+}
+#bubbleBanner {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  gap: 12px;
+  border: 1px solid black;
+}
+#bubbleTitle {
+  font-size: 2.2rem;
+  font-weight: 800;
+}
+#bubbleHeading {
+  font-size: 1.6rem;
+  font-weight: 300;
+}
+#bubblePara {
+  font-size: 1.2rem;
+  font-weight: 100;
+}
+#knowAboutUs {
+  background-color: rgb(52, 52, 151);
+  font-size: 17px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+  border: none;
+}
+#bubbleBannerImage > img {
+  height: 350px;
+  width: 440px;
+}
+
+#ourServicesContainer{
+  width: 100%;
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-color: white;
+  padding: 30px 0px;
+  gap: 30px;
+}
+#servicesTitle{
+  font-size: 1.8rem;
+  font-weight: 500;
+}
+#cardsContainer{
+  width: 70%;
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 70px;
+}
+.serviceCards{
+  width: 30%;
+  border: 1px solid black;
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  gap: 10px;
+}
+.serviceCardsImages{
+  height: 40px;
+  width: 40px;
+}
+.serviceCardsContent{
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  gap: 20px;
+}
+.moreInfo{
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+
 @media screen and (max-width: 323px) {
+  #logo > img {
+    height: 30px;
+    width: 150px;
+    margin: 0;
+  }
+  nav {
+    height: 65px;
+    width: 100%;
+    padding: 0px 15px;
+  }
+  #menuIcon {
+    display: flex;
+  }
+  #navLinks > ul {
+    display: none;
+  }
+  #getInTouch {
+    display: none;
+  }
   main {
     top: 65px;
   }
@@ -186,45 +306,13 @@ main {
     padding: 10px 25px;
     font-size: 12px;
   }
-}
-
-#brandsContainer {
-  width: 100%;
-  border: 1px solid black;
-  display: flex;
-  align-items: center;
-  justify-content: space-evenly;
-  background-color: white;
-}
-#bannerHeading {
-  font-size: 18px;
-  padding: 20px 30px;
-  border-right: 2px solid black;
-}
-#brandsImages {
-  height: 90px;
-  border: 1px solid black;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 70px;
-}
-#brandsImages > img {
-  height: 40px;
-  width: 40px;
-}
-#brandsImages > .abstract {
-  height: 40px;
-  width: 50px;
-}
-@media screen and (max-width: 323px) {
   #brandsContainer {
     justify-content: center;
     flex-direction: column;
   }
   #bannerHeading {
     font-size: 16px;
-    padding: 20px 17PX;
+    padding: 20px 17px;
     border-bottom: 2px solid black;
     border-right: none;
   }
@@ -235,4 +323,68 @@ main {
     gap: 40px;
     padding: 25px 20px;
   }
+  #bubbleBannerContainer {
+  flex-direction: column-reverse;
+  align-items: end;
+  padding: 30px 0px;
+  gap: 30px;
+}
+#bubbleBanner {
+  width: 100%;
+  gap: 10px;
+  padding: 0px 20px;
+}
+#bubbleTitle {
+  font-size: 1.6rem;
+}
+#bubbleHeading {
+  font-size: 1.4rem;
+}
+#bubblePara {
+  font-size: 1.1rem;
+}
+#knowAboutUs {
+  font-size: 14px;
+}
+#bubbleBannerImage > img {
+  height: 170px;
+  width: 250px;
+}
+
+#ourServicesContainer{
+  padding: 20px 0px;
+  gap: 20px;
+}
+#servicesTitle{
+  font-size: 1.5rem;
+}
+#cardsContainer{
+  width: 100%;
+  padding: 20px 20px;
+  gap: 40px;
+}
+.serviceCards{
+  width: 100%;
+  border: 1px solid black;
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  gap: 10px;
+}
+.serviceCardsImages{
+  height: 40px;
+  width: 40px;
+}
+.serviceCardsContent{
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  gap: 20px;
+}
+.moreInfo{
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+}
 }
