@@ -71,7 +71,7 @@
 // console.log(data[4]);
 // console.log(data.charAt(5));                         //String methods
 // console.log(data.indexOf('i'));
-// console.log(data.indexOf('i',3));
+// console.log(data.indexOf('i',2));
 // console.log(data.lastIndexOf('i'));
 // console.log(data.substring(1,6));
 // console.log(data.slice(5,8));

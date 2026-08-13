@@ -4,6 +4,8 @@
 // let op=(str.match(/[aeiou]/gi) || []).length
 // console.log(op);
 
+// Remove duplicates and max value
+
 // let num= [1,1,1,2,2,5,6,4,4,5]
 // let uni=[...new Set(num)]
 // console.log(uni);
@@ -160,6 +162,7 @@
 //     return [...duplicates]
 // }
 // console.log(duplicates([1,1,1,2,2,3,3,4,5]));
+
 
 
 //flatten array
